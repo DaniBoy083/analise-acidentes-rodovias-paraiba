@@ -1,0 +1,14 @@
+{
+  "raw_accident_rows_pb": 1978,
+  "processed_accident_rows_pb": 1978,
+  "unique_accident_ids": 1978,
+  "duplicate_accident_ids": 0,
+  "population_rows": 223,
+  "fleet_rows": 223,
+  "accident_municipalities": 71,
+  "join_coverage_population_percent": 100.0,
+  "join_coverage_fleet_percent": 100.0,
+  "unmatched_population": [],
+  "unmatched_fleet": [],
+  "missing_values_processed": {}
+}

@@ -1,0 +1,406 @@
+{
+  "project": "Mapa de Risco Rodoviário da Paraíba",
+  "generated_at_utc": "2026-07-23T21:36:34.115490+00:00",
+  "file_count": 77,
+  "total_size_bytes": 40241939,
+  "analysis_scope": {
+    "state": "PB",
+    "year": 2025,
+    "accidents": 1978,
+    "municipalities_with_accidents": 71,
+    "roads": 11
+  },
+  "validation": {
+    "pytest": "4 passed",
+    "artifact_verification": "passed",
+    "notebook_errors": 0,
+    "join_coverage_percent": 100.0
+  },
+  "files": [
+    {
+      "path": ".env.example",
+      "size_bytes": 131,
+      "sha256": "31522513b584b34fc3e20e85ae62c1eb8e6df75acd39ca6197a9a6576ffa0f32"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "size_bytes": 496,
+      "sha256": "a71237219996916ae0227f4cd61d9331f2d7e87bac2443af7a86d4fa8f74c668"
+    },
+    {
+      "path": ".gitignore",
+      "size_bytes": 166,
+      "sha256": "d6fc2a04d51a5de5a66e3d3edeb3428862e582d124326825f61783ef2f3e91c4"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "size_bytes": 367,
+      "sha256": "b5b83933f68e17d483c30ffcd164cc1432c808687be960ea7145494a57ba0cfb"
+    },
+    {
+      "path": "LICENSE",
+      "size_bytes": 1086,
+      "sha256": "1c167ff2df68ca6a54d9fd1cfbdcf9175b090b20737e48081099e8e8c6065bcf"
+    },
+    {
+      "path": "Makefile",
+      "size_bytes": 259,
+      "sha256": "cbb1255a48c74b0a26592bbbbea251d09e6414773a76f92c62c1e69295032123"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 7829,
+      "sha256": "fa2254321c98e1c231dd6b07f97e7461c6db0c5a84827bda0262de31034b0671"
+    },
+    {
+      "path": "SECURITY.md",
+      "size_bytes": 757,
+      "sha256": "b3b4bb991eae533651c200101881de6fb55f9ff13566b4ea7646394cbed387f3"
+    },
+    {
+      "path": "dashboard/README.md",
+      "size_bytes": 278,
+      "sha256": "0a76fc60f9c4acd1e93d051a59cb8fa0168f75553f48ed62b1158b400d575fb3"
+    },
+    {
+      "path": "dashboard/index.html",
+      "size_bytes": 5930973,
+      "sha256": "e3f84d0b187d4838489406c494d6c6683e16be3d5dba685f0ae49fdf8fa02ebb"
+    },
+    {
+      "path": "data/dashboard/causas.csv",
+      "size_bytes": 4061,
+      "sha256": "f36a871953502961d0cf6e6230314502d4f4717cd316515f31ff3a2506a0500d"
+    },
+    {
+      "path": "data/dashboard/condicoes_tempo.csv",
+      "size_bytes": 674,
+      "sha256": "f2635adb6f60b4a49f2b74347253be0a3c03b2ff97cdfe3210527524dba23720"
+    },
+    {
+      "path": "data/dashboard/dia_semana_faixa_horaria.csv",
+      "size_bytes": 211,
+      "sha256": "9f1c4759812d77f746768875cb4fa13a02a9a503252dd87a3d65fceac3f8621c"
+    },
+    {
+      "path": "data/dashboard/evolucao_mensal.csv",
+      "size_bytes": 706,
+      "sha256": "8e88dc777afd7bc6a584b17782c93806e28e61add2c15e04eb28b30b8e436cb4"
+    },
+    {
+      "path": "data/dashboard/faixas_horarias.csv",
+      "size_bytes": 422,
+      "sha256": "055feb2e29ec5bc2e6850f9ae1178fe95a1d1d9126d9c689ee65a12031075ce6"
+    },
+    {
+      "path": "data/dashboard/indicadores_gerais.json",
+      "size_bytes": 324,
+      "sha256": "6fc2fb2fb9aa4eded9bec2436677c5349cb68274a06f87b539ee8c88b4e4ddf1"
+    },
+    {
+      "path": "data/dashboard/mapa_acidentes.csv",
+      "size_bytes": 268974,
+      "sha256": "ec74287b2042b580188be4df85b82d3831d0e8637a9a9cadd9421e4c7dccf9db"
+    },
+    {
+      "path": "data/dashboard/municipios.csv",
+      "size_bytes": 44342,
+      "sha256": "f135fae051bcef5eb6d3fa1c2933487d2dd8b0435fe30c8449766df1b897f93a"
+    },
+    {
+      "path": "data/dashboard/rodovias.csv",
+      "size_bytes": 745,
+      "sha256": "9505d3c57239d7d543f96e60f99de08570b01613da3f64b846669b774ae3361f"
+    },
+    {
+      "path": "data/dashboard/tipos_acidente.csv",
+      "size_bytes": 1346,
+      "sha256": "85bc580ae5379d94bbedcff09987b08d19984b0a9c3c5aa72677120560cb7e18"
+    },
+    {
+      "path": "data/dashboard/tipos_pista.csv",
+      "size_bytes": 363,
+      "sha256": "cf9c60b95378625027bbf4bf2d6297dc3d7af2979f9987ff622a00d79ef65bc7"
+    },
+    {
+      "path": "data/interim/acidentes_pb_tratados.csv",
+      "size_bytes": 985797,
+      "sha256": "cd62d1963772bf99977572bda7f525ce4593bc459fa74a85189a8df257a0790f"
+    },
+    {
+      "path": "data/interim/frota_pb_tratada.csv",
+      "size_bytes": 19962,
+      "sha256": "13f0a7ec2738d97049fee24c9bb1a820da567590de6b1eab51a3625cea243d82"
+    },
+    {
+      "path": "data/interim/populacao_pb_2025.csv",
+      "size_bytes": 11170,
+      "sha256": "b6d70eb923c9abb17649e576cc73d5e9149c5da28941ec04cf0a16c61e79fc61"
+    },
+    {
+      "path": "data/processed/base_analitica_acidentes.csv",
+      "size_bytes": 985797,
+      "sha256": "cd62d1963772bf99977572bda7f525ce4593bc459fa74a85189a8df257a0790f"
+    },
+    {
+      "path": "data/processed/indicadores_municipais.csv",
+      "size_bytes": 44342,
+      "sha256": "1296557ab2810414b9d775c52268d6921ab431b0fb883c63765bdfd3c282441d"
+    },
+    {
+      "path": "data/raw/SOURCE_MANIFEST.json",
+      "size_bytes": 2099,
+      "sha256": "bb88dae4d6ffb7cb30d999a0dfdc0592c753d346e1ff3b38a0bcc8941e426a8a"
+    },
+    {
+      "path": "data/raw/datatran2025.csv",
+      "size_bytes": 21143436,
+      "sha256": "bb844d45a07b5b50f5f76011e28f47e370fa6742e9211edac5510dcbe72ce4d8"
+    },
+    {
+      "path": "data/raw/frota_municipio_dez_2025.xlsx",
+      "size_bytes": 736087,
+      "sha256": "bc2a01160c9f730d26a6fd37140c41d4bba399e53698d44db8a825ee12463468"
+    },
+    {
+      "path": "data/raw/populacao_2025.pdf",
+      "size_bytes": 3110055,
+      "sha256": "46dcef951229d156337626c3e4a8dbfcaa3db9648c2be33827c18cb757c7ceef"
+    },
+    {
+      "path": "docs/arquitetura.md",
+      "size_bytes": 1895,
+      "sha256": "3728ff975082042f0a29b5b795ce809a955b042d6c121203cf7dc5696c184927"
+    },
+    {
+      "path": "docs/decisoes_metodologicas.md",
+      "size_bytes": 1760,
+      "sha256": "36f0e45a371e82e05c69a510264618a7d709e515729452c1eca05c396c692219"
+    },
+    {
+      "path": "docs/dicionario_dados.csv",
+      "size_bytes": 4306,
+      "sha256": "e0af33b1c471d7cee89153230f3826c2c11c3672978cf3b149a31f7ce956f29d"
+    },
+    {
+      "path": "docs/dicionario_dados.md",
+      "size_bytes": 4717,
+      "sha256": "8fe6187427ab6dad0d4f5dc9b1bc094201da0210eb7816af3a16ebd3370c9c18"
+    },
+    {
+      "path": "docs/guia_looker_studio.md",
+      "size_bytes": 2249,
+      "sha256": "ab5013cac50389e54e4240b2993c15cd34b876d47cd72c6079257c447502ca7d"
+    },
+    {
+      "path": "notebooks/01_analise_completa.ipynb",
+      "size_bytes": 110880,
+      "sha256": "67d0d4695aed066d3b2f826bb1b4bd514bd1b80c843a371239e1e6551ae8c22e"
+    },
+    {
+      "path": "pyproject.toml",
+      "size_bytes": 1078,
+      "sha256": "709a54d700364d34c4ccdb9f673b001455f12e1f68ae3726a1430f355ec2bddd"
+    },
+    {
+      "path": "reports/analise_acidentes_paraiba.xlsx",
+      "size_bytes": 75343,
+      "sha256": "f05d68cdfba71f2ccf7e6bbe4f125b5ffea1df689085619abb279a4882c521f9"
+    },
+    {
+      "path": "reports/dashboard_interativo.html",
+      "size_bytes": 5930973,
+      "sha256": "e3f84d0b187d4838489406c494d6c6683e16be3d5dba685f0ae49fdf8fa02ebb"
+    },
+    {
+      "path": "reports/data_quality_report.json",
+      "size_bytes": 388,
+      "sha256": "cb1e5326d873cc069793fff843332cee4fd0384b092bb94f55220594730603e5"
+    },
+    {
+      "path": "reports/figures/01_acidentes_por_mes.png",
+      "size_bytes": 115593,
+      "sha256": "19b376eef034f8a01097ded01a4d172260e5d72c210318f6a1fefffe670a64c9"
+    },
+    {
+      "path": "reports/figures/02_acidentes_por_rodovia.png",
+      "size_bytes": 41945,
+      "sha256": "da3af7978a7841d2228a101098a8d90a3fa41a828500fdfe5b625a734da94a31"
+    },
+    {
+      "path": "reports/figures/03_principais_causas.png",
+      "size_bytes": 103950,
+      "sha256": "6a21bc0d14232170199141cc99ac623449aa0eca8f1f6db97c95dfa2cbe5efff"
+    },
+    {
+      "path": "reports/figures/04_ranking_municipios_absoluto.png",
+      "size_bytes": 62944,
+      "sha256": "61ed8e1da92a43445261ca16b959e4591b192f6ee2b0ffe8ca89ba92235b27e5"
+    },
+    {
+      "path": "reports/figures/05_ranking_municipios_taxa.png",
+      "size_bytes": 75049,
+      "sha256": "22212d0c3870f08ac48e4286dbe6e9f90e7b5f6562b9abcffdb182f08883238b"
+    },
+    {
+      "path": "reports/figures/06_mapa_calor_dia_horario.png",
+      "size_bytes": 61832,
+      "sha256": "c883a1546a8472e3f37d2934f70e85d51ef35ca9a96b59fa1670f604c9d2e5d3"
+    },
+    {
+      "path": "reports/figures/07_fatalidade_dia_noite.png",
+      "size_bytes": 34590,
+      "sha256": "73b6b11dee3bfac3ecfb384e39c07b17823e71b9208816d775774299508df8da"
+    },
+    {
+      "path": "reports/figures/08_frota_vs_acidentes.png",
+      "size_bytes": 52841,
+      "sha256": "d3472293c136812e6e81d74f09c339163f444202c7626d3b4f403b88b8141028"
+    },
+    {
+      "path": "reports/insights.json",
+      "size_bytes": 7518,
+      "sha256": "884a89d2dded78b0282b6ee2312eb2a99442580069d6e1dec36b8529c7b97386"
+    },
+    {
+      "path": "reports/relatorio_executivo.md",
+      "size_bytes": 4598,
+      "sha256": "ea02fe565084a9d3ca44e0d838da2427c0c51b2eccb61c99fe1d172e5492038f"
+    },
+    {
+      "path": "reports/workbook_dashboard_preview.png",
+      "size_bytes": 197702,
+      "sha256": "5e33cd1bf8a40376a8b7811ecdbe688570669ffeb2047a3ab2289710e0022bcd"
+    },
+    {
+      "path": "requirements.txt",
+      "size_bytes": 93,
+      "sha256": "00c8f042da27b3a80facb068af2ee16fc889cf71cf0c2af2d8f5a7a3982c3767"
+    },
+    {
+      "path": "scripts/run_pipeline.py",
+      "size_bytes": 81,
+      "sha256": "96607700173476f396c3bcef07a340f1feec0635d10a97651904e8e58ddfcd09"
+    },
+    {
+      "path": "scripts/verify_project.py",
+      "size_bytes": 1026,
+      "sha256": "fffbf7dc1e34b979ddf99b7a49a6805059c092dea755a81775958cc4ae8eac41"
+    },
+    {
+      "path": "src/road_risk/__init__.py",
+      "size_bytes": 63,
+      "sha256": "49110da05d306b6a9103da749ba78e5827d6e72b489d506710f59cf2fe69d390"
+    },
+    {
+      "path": "src/road_risk/application/__init__.py",
+      "size_bytes": 63,
+      "sha256": "49110da05d306b6a9103da749ba78e5827d6e72b489d506710f59cf2fe69d390"
+    },
+    {
+      "path": "src/road_risk/application/analysis.py",
+      "size_bytes": 5096,
+      "sha256": "9c8f8e5554b35f882e758d2fcafd02c9fa072285bf4442564ba9fb699668880d"
+    },
+    {
+      "path": "src/road_risk/application/pipeline.py",
+      "size_bytes": 6148,
+      "sha256": "d81d6adab8f0b1beb3a918f8123dd622d3c1f45e666b4c9647bbee9ce1eeca8a"
+    },
+    {
+      "path": "src/road_risk/application/quality.py",
+      "size_bytes": 1657,
+      "sha256": "d2016906b2a815635b412696b35d2b0a06eaa1ca483e6f72adb01d4026718b80"
+    },
+    {
+      "path": "src/road_risk/config.py",
+      "size_bytes": 1218,
+      "sha256": "4b8d3be85d50d94e6d8b0fe1e16e1867b06cb4859b1dc54f0b3ba71dd47b830c"
+    },
+    {
+      "path": "src/road_risk/domain/__init__.py",
+      "size_bytes": 63,
+      "sha256": "49110da05d306b6a9103da749ba78e5827d6e72b489d506710f59cf2fe69d390"
+    },
+    {
+      "path": "src/road_risk/domain/features.py",
+      "size_bytes": 3767,
+      "sha256": "320b1cc31a9d407f4a93b4c03f578f51e2907636c7a2fa1ae5916ae2032fb367"
+    },
+    {
+      "path": "src/road_risk/domain/metrics.py",
+      "size_bytes": 2579,
+      "sha256": "4fa6c0992028a05d7b008122ccc988e2c4108fc01c6ca468fe52992e1898e63f"
+    },
+    {
+      "path": "src/road_risk/domain/normalization.py",
+      "size_bytes": 932,
+      "sha256": "3d008c6f64b5ee80f89124adf9a161ab4796fb5918041fcff74d792555bcc7a0"
+    },
+    {
+      "path": "src/road_risk/exceptions.py",
+      "size_bytes": 286,
+      "sha256": "5a1dd404b2e718718dc415818a04364526a86cd49c130e36856ae774ef997721"
+    },
+    {
+      "path": "src/road_risk/infrastructure/__init__.py",
+      "size_bytes": 63,
+      "sha256": "49110da05d306b6a9103da749ba78e5827d6e72b489d506710f59cf2fe69d390"
+    },
+    {
+      "path": "src/road_risk/infrastructure/readers.py",
+      "size_bytes": 3790,
+      "sha256": "c63be4994b0943c96e77644f2754c1bcf6bbfde50338ebe04df923a29a86c961"
+    },
+    {
+      "path": "src/road_risk/infrastructure/security.py",
+      "size_bytes": 1210,
+      "sha256": "14f9af7cfd709771a16f2616690f4f92b63031070dcba41fc18b0fbe4d78a37b"
+    },
+    {
+      "path": "src/road_risk/infrastructure/writers.py",
+      "size_bytes": 989,
+      "sha256": "71d899434a399c668c2ab1a200c93486d429439e08fa5a12d43252a0ac183de1"
+    },
+    {
+      "path": "src/road_risk/interfaces/__init__.py",
+      "size_bytes": 63,
+      "sha256": "49110da05d306b6a9103da749ba78e5827d6e72b489d506710f59cf2fe69d390"
+    },
+    {
+      "path": "src/road_risk/interfaces/cli.py",
+      "size_bytes": 1073,
+      "sha256": "7480a03808e637b7c18451f824c1197be0ff92d1d7e66715916dae396d339794"
+    },
+    {
+      "path": "src/road_risk/presentation/__init__.py",
+      "size_bytes": 63,
+      "sha256": "49110da05d306b6a9103da749ba78e5827d6e72b489d506710f59cf2fe69d390"
+    },
+    {
+      "path": "src/road_risk/presentation/charts.py",
+      "size_bytes": 4206,
+      "sha256": "52b61a2bbea7d4b64fe038bdb0bbf00789b9db4ee075d2da8fc3566a790aae87"
+    },
+    {
+      "path": "src/road_risk/presentation/dashboard.py",
+      "size_bytes": 9585,
+      "sha256": "947fc475e67cc31174e985839e0c769e45e4fef5be9c7460c625bbfaaa74b94b"
+    },
+    {
+      "path": "tests/test_features.py",
+      "size_bytes": 1651,
+      "sha256": "90ca6476c63434376abff656f2a7da24c1b08cf16edce65e65fcd6c41341cb84"
+    },
+    {
+      "path": "tests/test_metrics.py",
+      "size_bytes": 288,
+      "sha256": "224fbbf30f03a1bdfd09c2e214238e7fd72ab201944e46de31362e52eb58372d"
+    },
+    {
+      "path": "tests/test_normalization.py",
+      "size_bytes": 480,
+      "sha256": "16ac24bfc965d737bf5c2a95b3e946882195e3d98f5dbf36babc91a64ac50958"
+    }
+  ]
+}

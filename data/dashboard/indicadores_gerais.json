@@ -1,0 +1,13 @@
+{
+  "total_acidentes": 1978,
+  "total_mortos": 142,
+  "total_feridos_graves": 677,
+  "total_feridos_leves": 1607,
+  "total_vitimas": 2426,
+  "acidentes_fatais": 127,
+  "percentual_acidentes_fatais": 6.42,
+  "indice_gravidade_total": 4348,
+  "indice_gravidade_medio": 2.2,
+  "municipios_com_acidentes": 71,
+  "rodovias": 11
+}

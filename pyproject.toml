@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mapa-risco-rodoviario-paraiba"
+version = "1.0.0"
+description = "Análise de acidentes em rodovias federais da Paraíba em 2025."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Daniel Costa Carvalho Martins" }]
+dependencies = [
+  "pandas>=2.2,<3",
+  "numpy>=2.0,<3",
+  "matplotlib>=3.9,<4",
+  "plotly>=5.24,<7",
+  "pypdf>=5,<6",
+  "openpyxl>=3.1,<4",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8,<9",
+  "ruff>=0.9,<1",
+  "mypy>=1.14,<2",
+  "bandit>=1.8,<2",
+  "pandas-stubs>=2.2",
+]
+
+[project.scripts]
+road-risk = "road_risk.interfaces.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S"]
+ignore = ["S101"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+ignore_missing_imports = true
+
+[tool.bandit]
+exclude_dirs = ["tests"]

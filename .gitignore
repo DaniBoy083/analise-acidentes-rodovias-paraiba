@@ -1,0 +1,167 @@
+# ==============================
+# Python
+# ==============================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+credentials.*
+
+# ==============================
+# Dependências e builds
+# ==============================
+
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ==============================
+# Testes e qualidade
+# ==============================
+
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.hypothesis/
+coverage.xml
+*.cover
+*.py,cover
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ==============================
+# Dados gerados localmente
+# ==============================
+
+data/raw/*
+data/interim/*
+data/processed/*
+
+# Mantém a estrutura das pastas
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+# Arquivos temporários de dados
+*.tmp
+*.temp
+*.bak
+*.backup
+*.part
+*.crdownload
+~$*.xlsx
+~$*.xls
+~$*.csv
+
+# Bancos locais
+*.db
+*.sqlite
+*.sqlite3
+
+# ==============================
+# Logs e execução
+# ==============================
+
+*.log
+logs/
+tmp/
+temp/
+.cache/
+
+# ==============================
+# Arquivos compactados
+# ==============================
+
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# ==============================
+# VS Code e IDEs
+# ==============================
+
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+
+.idea/
+*.code-workspace
+*.swp
+*.swo
+
+# ==============================
+# Sistema operacional
+# ==============================
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+.directory
+.Trash-*
+
+# ==============================
+# Ferramentas locais
+# ==============================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Arquivos locais do projeto
+.local/
+artifacts/
+scratch/
