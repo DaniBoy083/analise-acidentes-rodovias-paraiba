@@ -10,15 +10,33 @@ permissions:
 jobs:
   quality:
     runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
           cache: pip
-      - run: python -m pip install --upgrade pip
-      - run: python -m pip install -e ".[dev]"
-      - run: ruff check src tests scripts
-      - run: pytest
-      - run: bandit -r src
-      - run: python scripts/verify_project.py
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[dev]"
+
+      - name: Validate Python project
+        run: |
+          ruff check src tests scripts
+          pytest
+          bandit -r src
+          python scripts/verify_project.py
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Validate TypeScript front-end
+        working-directory: dashboard
+        run: |
+          npm install --no-audit --no-fund
+          npm run build

@@ -1,8 +1,8 @@
 {
   "project": "Mapa de Risco Rodoviário da Paraíba",
-  "generated_at_utc": "2026-07-23T21:36:34.115490+00:00",
-  "file_count": 77,
-  "total_size_bytes": 40241939,
+  "generated_at_utc": "2026-07-24T01:45:58.587978+00:00",
+  "file_count": 125,
+  "total_size_bytes": 34459412,
   "analysis_scope": {
     "state": "PB",
     "year": 2025,
@@ -14,7 +14,26 @@
     "pytest": "4 passed",
     "artifact_verification": "passed",
     "notebook_errors": 0,
-    "join_coverage_percent": 100.0
+    "join_coverage_percent": 100.0,
+    "typescript_check": "passed",
+    "frontend_build": "passed",
+    "frontend_static_assets": "passed"
+  },
+  "frontend": {
+    "language": "TypeScript",
+    "architecture": [
+      "domain",
+      "application",
+      "infrastructure",
+      "presentation"
+    ],
+    "theme": [
+      "black",
+      "red",
+      "white"
+    ],
+    "power_bi_embed_variable": "VITE_POWER_BI_EMBED_URL",
+    "build_output": "dashboard/dist"
   },
   "files": [
     {
@@ -24,13 +43,33 @@
     },
     {
       "path": ".github/workflows/ci.yml",
-      "size_bytes": 496,
-      "sha256": "a71237219996916ae0227f4cd61d9331f2d7e87bac2443af7a86d4fa8f74c668"
+      "size_bytes": 836,
+      "sha256": "852bae96513a07de8c6195cc62f95758bde94db1b8ad5b8c5bfd0c9c5c4802ba"
     },
     {
       "path": ".gitignore",
-      "size_bytes": 166,
-      "sha256": "d6fc2a04d51a5de5a66e3d3edeb3428862e582d124326825f61783ef2f3e91c4"
+      "size_bytes": 779,
+      "sha256": "f3c2dfc2928353ce4e36b23d5a1f789a794af55f5cba74ec7a8f20c2fe8f4ade"
+    },
+    {
+      "path": ".pytest_cache/.gitignore",
+      "size_bytes": 37,
+      "sha256": "3ed731b65d06150c138e2dadb0be0697550888a6b47eb8c45ecc9adba8b8e9bd"
+    },
+    {
+      "path": ".pytest_cache/CACHEDIR.TAG",
+      "size_bytes": 191,
+      "sha256": "37dc88ef9a0abeddbe81053a6dd8fdfb13afb613045ea1eb4a5c815a74a3bde4"
+    },
+    {
+      "path": ".pytest_cache/README.md",
+      "size_bytes": 302,
+      "sha256": "73fd6fccdd802c419a6b2d983d6c3173b7da97558ac4b589edec2dfe443db9ad"
+    },
+    {
+      "path": ".pytest_cache/v/cache/nodeids",
+      "size_bytes": 288,
+      "sha256": "dd8b8bab829145de10761a19a0b1acd9dbdaa5cac75e47bd847e3784fc93913a"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -49,8 +88,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 7829,
-      "sha256": "fa2254321c98e1c231dd6b07f97e7461c6db0c5a84827bda0262de31034b0671"
+      "size_bytes": 13537,
+      "sha256": "d9d0a19d7bf7a33fb65be83fdb1278ce729ea5d606167ff9b58ea00c45dff4f3"
     },
     {
       "path": "SECURITY.md",
@@ -58,14 +97,174 @@
       "sha256": "b3b4bb991eae533651c200101881de6fb55f9ff13566b4ea7646394cbed387f3"
     },
     {
+      "path": "dashboard/.env.example",
+      "size_bytes": 333,
+      "sha256": "4b89b87acaad5581a942535765b56e464bb3ff80fe49e902264f249b1e22afac"
+    },
+    {
       "path": "dashboard/README.md",
-      "size_bytes": 278,
-      "sha256": "0a76fc60f9c4acd1e93d051a59cb8fa0168f75553f48ed62b1158b400d575fb3"
+      "size_bytes": 1516,
+      "sha256": "7ae16e1a9a1bcf63a1bdb61c9b40eab999b9825c3cd4bb802d6ab7e4bd60d7bc"
+    },
+    {
+      "path": "dashboard/dist/assets/application/loadDashboard.js",
+      "size_bytes": 695,
+      "sha256": "0ab731943ceb98b58f9dfeea93b1476173d470b0b866fa6593f37daead55735f"
+    },
+    {
+      "path": "dashboard/dist/assets/domain/dashboard.js",
+      "size_bytes": 11,
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "dashboard/dist/assets/infrastructure/csv.js",
+      "size_bytes": 1859,
+      "sha256": "a106798f9b6647968a9eb54b4d6bd81fdfb8fefbeddd2bb0ec61a587ef457df5"
+    },
+    {
+      "path": "dashboard/dist/assets/infrastructure/httpDashboardRepository.js",
+      "size_bytes": 2270,
+      "sha256": "95c106c95a0f7060fc90a5206d12d5783a8958b957ea1db6cd44f0d224ee50dd"
+    },
+    {
+      "path": "dashboard/dist/assets/main.js",
+      "size_bytes": 4250,
+      "sha256": "cccdcfd58b0ad885c6944f739bd372dbd492bf87e1934414c83d1ddf193c91c5"
+    },
+    {
+      "path": "dashboard/dist/assets/presentation/charts.js",
+      "size_bytes": 5750,
+      "sha256": "df778cd0c896435072c48cf15f6d0f8b29caeceeb13a93f6e7179318b43c3aae"
+    },
+    {
+      "path": "dashboard/dist/assets/presentation/renderDashboard.js",
+      "size_bytes": 2139,
+      "sha256": "492e15a99ed6f1537b95234f1c898c7f011ac778a10909f065e8d9cfe1e311cc"
+    },
+    {
+      "path": "dashboard/dist/assets/styles.css",
+      "size_bytes": 19792,
+      "sha256": "5761bb62ec7c1682032ffce12b8ba87aa1d994c96cd90b78ccef3c3ad4a314b0"
+    },
+    {
+      "path": "dashboard/dist/config.js",
+      "size_bytes": 63,
+      "sha256": "37ef7c48b9a01d4dc3ff15af8ea583f359cb63689dce570316e9467e957d5b36"
+    },
+    {
+      "path": "dashboard/dist/data/evolucao_mensal.csv",
+      "size_bytes": 706,
+      "sha256": "8e88dc777afd7bc6a584b17782c93806e28e61add2c15e04eb28b30b8e436cb4"
+    },
+    {
+      "path": "dashboard/dist/data/indicadores_gerais.json",
+      "size_bytes": 324,
+      "sha256": "6fc2fb2fb9aa4eded9bec2436677c5349cb68274a06f87b539ee8c88b4e4ddf1"
+    },
+    {
+      "path": "dashboard/dist/data/rodovias.csv",
+      "size_bytes": 745,
+      "sha256": "9505d3c57239d7d543f96e60f99de08570b01613da3f64b846669b774ae3361f"
+    },
+    {
+      "path": "dashboard/dist/index.html",
+      "size_bytes": 13272,
+      "sha256": "505b0b7880f15ef4d37b5e80c0549321e59419a064cf6204433fb5c338770a07"
     },
     {
       "path": "dashboard/index.html",
-      "size_bytes": 5930973,
-      "sha256": "e3f84d0b187d4838489406c494d6c6683e16be3d5dba685f0ae49fdf8fa02ebb"
+      "size_bytes": 13272,
+      "sha256": "505b0b7880f15ef4d37b5e80c0549321e59419a064cf6204433fb5c338770a07"
+    },
+    {
+      "path": "dashboard/package.json",
+      "size_bytes": 495,
+      "sha256": "a65001778ecc59fb81fb8a6f5117576459215b92d47c3984d92f3310e5173f73"
+    },
+    {
+      "path": "dashboard/public/data/evolucao_mensal.csv",
+      "size_bytes": 706,
+      "sha256": "8e88dc777afd7bc6a584b17782c93806e28e61add2c15e04eb28b30b8e436cb4"
+    },
+    {
+      "path": "dashboard/public/data/indicadores_gerais.json",
+      "size_bytes": 324,
+      "sha256": "6fc2fb2fb9aa4eded9bec2436677c5349cb68274a06f87b539ee8c88b4e4ddf1"
+    },
+    {
+      "path": "dashboard/public/data/rodovias.csv",
+      "size_bytes": 745,
+      "sha256": "9505d3c57239d7d543f96e60f99de08570b01613da3f64b846669b774ae3361f"
+    },
+    {
+      "path": "dashboard/scripts/build.mjs",
+      "size_bytes": 2460,
+      "sha256": "224158940cac653af68f26b6f8913136fe1196fe9044ecd54ff4ee28a5b5f10a"
+    },
+    {
+      "path": "dashboard/scripts/serve.mjs",
+      "size_bytes": 2228,
+      "sha256": "a792c7fffadcdd45399fee15de82ff150cf63fa44bee4264eddc5e5b8003a740"
+    },
+    {
+      "path": "dashboard/scripts/sync-data.mjs",
+      "size_bytes": 910,
+      "sha256": "75f374836a870adf5bc8c3bf2069f414595efade5392c635db1bbe32230213cf"
+    },
+    {
+      "path": "dashboard/src/application/loadDashboard.ts",
+      "size_bytes": 798,
+      "sha256": "81590c98c15c7b25e8bb68ec99376d803f9bc3b4a800c585e53873568c1fa8d4"
+    },
+    {
+      "path": "dashboard/src/domain/dashboard.ts",
+      "size_bytes": 1226,
+      "sha256": "2e1079468e0e5cf187f29740cdb3feaefefabc468f3dcf78b97dc6e9038fa38d"
+    },
+    {
+      "path": "dashboard/src/global.d.ts",
+      "size_bytes": 101,
+      "sha256": "c906d05852ffdef863a068149e58d926b299c5181a4d64ad8407ca0fc9002ce3"
+    },
+    {
+      "path": "dashboard/src/infrastructure/csv.ts",
+      "size_bytes": 1829,
+      "sha256": "19de66f5a82a66cde10121e0ef55406e2725a61fea69acfc7141edf479985030"
+    },
+    {
+      "path": "dashboard/src/infrastructure/httpDashboardRepository.ts",
+      "size_bytes": 2419,
+      "sha256": "cad7caef44c8660ed4dc91471f87f4fdd7fc35c93d7a82cdbb6233889c0d3bab"
+    },
+    {
+      "path": "dashboard/src/main.ts",
+      "size_bytes": 4179,
+      "sha256": "6dcc0e6a9bb23844e596dabfdd28943728adc2ffb6d9d1aa7979c019dd7b7afb"
+    },
+    {
+      "path": "dashboard/src/presentation/charts.ts",
+      "size_bytes": 5868,
+      "sha256": "441e168d720b8f6b4e3cc3826e61d81af930dd158bc85bb5876addd5e02a84b3"
+    },
+    {
+      "path": "dashboard/src/presentation/renderDashboard.ts",
+      "size_bytes": 2348,
+      "sha256": "80774b8dea6c5d26fac65c22ed5085f8f7d763e54366640277bc83d027055186"
+    },
+    {
+      "path": "dashboard/src/styles.css",
+      "size_bytes": 19792,
+      "sha256": "5761bb62ec7c1682032ffce12b8ba87aa1d994c96cd90b78ccef3c3ad4a314b0"
+    },
+    {
+      "path": "dashboard/tsconfig.build.json",
+      "size_bytes": 179,
+      "sha256": "829a3295d63d0067f409920be6f1d82efa70aa303d7e5dc51e028fd60e07319d"
+    },
+    {
+      "path": "dashboard/tsconfig.json",
+      "size_bytes": 502,
+      "sha256": "68563eca2cde9e7b352ad571d1532117b1e2c71a0d2e7198fce26dc6d83e7f9a"
     },
     {
       "path": "data/dashboard/causas.csv",
@@ -123,6 +322,11 @@
       "sha256": "cf9c60b95378625027bbf4bf2d6297dc3d7af2979f9987ff622a00d79ef65bc7"
     },
     {
+      "path": "data/interim/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
       "path": "data/interim/acidentes_pb_tratados.csv",
       "size_bytes": 985797,
       "sha256": "cd62d1963772bf99977572bda7f525ce4593bc459fa74a85189a8df257a0790f"
@@ -146,6 +350,11 @@
       "path": "data/processed/indicadores_municipais.csv",
       "size_bytes": 44342,
       "sha256": "1296557ab2810414b9d775c52268d6921ab431b0fb883c63765bdfd3c282441d"
+    },
+    {
+      "path": "data/raw/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
       "path": "data/raw/SOURCE_MANIFEST.json",
@@ -188,9 +397,14 @@
       "sha256": "8fe6187427ab6dad0d4f5dc9b1bc094201da0210eb7816af3a16ebd3370c9c18"
     },
     {
-      "path": "docs/guia_looker_studio.md",
-      "size_bytes": 2249,
-      "sha256": "ab5013cac50389e54e4240b2993c15cd34b876d47cd72c6079257c447502ca7d"
+      "path": "docs/guia_power_bi.md",
+      "size_bytes": 5278,
+      "sha256": "2bd7500aa54fa9e6b736fb70900d39d51b69797fdbf7c3b5bdaf8f9d2eee1a3a"
+    },
+    {
+      "path": "netlify.toml",
+      "size_bytes": 1021,
+      "sha256": "61e1ce92804511b250091939a566c19a5437c75e56dcd35975c87d2bbeccaa3f"
     },
     {
       "path": "notebooks/01_analise_completa.ipynb",
@@ -264,8 +478,8 @@
     },
     {
       "path": "reports/relatorio_executivo.md",
-      "size_bytes": 4598,
-      "sha256": "ea02fe565084a9d3ca44e0d838da2427c0c51b2eccb61c99fe1d172e5492038f"
+      "size_bytes": 4616,
+      "sha256": "30e7917c20d987c55db76b4cea460a7be218deceda5c5f4dd26700e44b1d3308"
     },
     {
       "path": "reports/workbook_dashboard_preview.png",
@@ -291,6 +505,16 @@
       "path": "src/road_risk/__init__.py",
       "size_bytes": 63,
       "sha256": "49110da05d306b6a9103da749ba78e5827d6e72b489d506710f59cf2fe69d390"
+    },
+    {
+      "path": "src/road_risk/__pycache__/__init__.cpython-313.pyc",
+      "size_bytes": 290,
+      "sha256": "89accc5f600eccf0684db3d2787e7524967d0753796200b42acfc4f8d4a1bf26"
+    },
+    {
+      "path": "src/road_risk/__pycache__/config.cpython-313.pyc",
+      "size_bytes": 2329,
+      "sha256": "4941518c03231d6c08708098845018968917b03c89b6d4aff27892b085ac5edb"
     },
     {
       "path": "src/road_risk/application/__init__.py",
@@ -321,6 +545,26 @@
       "path": "src/road_risk/domain/__init__.py",
       "size_bytes": 63,
       "sha256": "49110da05d306b6a9103da749ba78e5827d6e72b489d506710f59cf2fe69d390"
+    },
+    {
+      "path": "src/road_risk/domain/__pycache__/__init__.cpython-313.pyc",
+      "size_bytes": 297,
+      "sha256": "2f1b01ab7d58927d9e0ff0d2adf958e8658bd527d5a5ee914af925a9ce6e4714"
+    },
+    {
+      "path": "src/road_risk/domain/__pycache__/features.cpython-313.pyc",
+      "size_bytes": 5908,
+      "sha256": "144cdcb42db35a3881fed47fd84a012458a26266cf8a632c9b97882368c21fc2"
+    },
+    {
+      "path": "src/road_risk/domain/__pycache__/metrics.cpython-313.pyc",
+      "size_bytes": 2874,
+      "sha256": "10386ed220ba38ff5c2d26d8a421ab57952d749c6b3e511d1ecd39e59c3348d2"
+    },
+    {
+      "path": "src/road_risk/domain/__pycache__/normalization.cpython-313.pyc",
+      "size_bytes": 1907,
+      "sha256": "ce03069a13eed20e57edc772261d87a532e84ea09bb5a8204671c8301528369f"
     },
     {
       "path": "src/road_risk/domain/features.py",
@@ -386,6 +630,21 @@
       "path": "src/road_risk/presentation/dashboard.py",
       "size_bytes": 9585,
       "sha256": "947fc475e67cc31174e985839e0c769e45e4fef5be9c7460c625bbfaaa74b94b"
+    },
+    {
+      "path": "tests/__pycache__/test_features.cpython-313-pytest-9.0.2.pyc",
+      "size_bytes": 4015,
+      "sha256": "7dbfc39b03cef2739c34e9ff5e4f42c3d3a15ddcbf342ceabaf2dff409e3dde3"
+    },
+    {
+      "path": "tests/__pycache__/test_metrics.cpython-313-pytest-9.0.2.pyc",
+      "size_bytes": 1706,
+      "sha256": "77709bc30f24c65737fb49aa5676a9e74bba70e132b2fd34d372afbabe1f8a69"
+    },
+    {
+      "path": "tests/__pycache__/test_normalization.cpython-313-pytest-9.0.2.pyc",
+      "size_bytes": 3745,
+      "sha256": "a3741132c18528290a1303e2e115900a4f3a47a59bdb3cd66427e00c9b50496e"
     },
     {
       "path": "tests/test_features.py",

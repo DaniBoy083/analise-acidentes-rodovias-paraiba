@@ -1,0 +1,16 @@
+{
+  "name": "mapa-risco-rodoviario-paraiba-web",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "sync:data": "node scripts/sync-data.mjs",
+    "check": "tsc -p tsconfig.json --pretty false",
+    "build:ts": "tsc -p tsconfig.build.json --pretty false",
+    "build": "npm run sync:data && npm run check && npm run build:ts && node scripts/build.mjs",
+    "dev": "npm run build && node scripts/serve.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3"
+  }
+}

@@ -131,5 +131,5 @@ Os dados sustentam três prioridades exploratórias:
 - integrar volume médio diário de tráfego do DNIT;
 - calcular taxas por quilômetro e por veículo-quilômetro;
 - investigar trechos críticos em janelas de quilometragem;
-- publicar o painel no Looker Studio;
+- concluir, publicar e incorporar o painel no Power BI;
 - automatizar a atualização anual.

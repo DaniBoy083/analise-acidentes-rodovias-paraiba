@@ -1,0 +1,34 @@
+{
+  "generated_at": "2026-07-23",
+  "sources": [
+    {
+      "name": "Acidentes 2025 agrupados por ocorrência",
+      "institution": "Polícia Rodoviária Federal (PRF)",
+      "official_landing_page": "https://www.gov.br/prf/pt-br/acesso-a-informacao/dados-abertos/dados-abertos-da-prf",
+      "official_file": "https://drive.google.com/file/d/1-G3MdmHBt6CprDwcW99xxC4BZ2DU5ryR/view",
+      "acquisition_note": "O ambiente de execução não conseguiu baixar o arquivo do Google Drive da PRF. Foi utilizada uma cópia pública integral hospedada no GitHub, validada por período, esquema e unicidade de IDs.",
+      "acquisition_url": "https://github.com/Dazilio-Gabriel/Projeto-integrador-III/raw/refs/heads/main/datatran2025.csv",
+      "local_file": "data/raw/datatran2025.csv",
+      "sha256": "bb844d45a07b5b50f5f76011e28f47e370fa6742e9211edac5510dcbe72ce4d8",
+      "rows_national": 72529,
+      "date_min": "2025-01-01",
+      "date_max": "2025-12-31"
+    },
+    {
+      "name": "Frota por Município e Tipo - dezembro de 2025",
+      "institution": "Secretaria Nacional de Trânsito (SENATRAN)",
+      "official_landing_page": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2025",
+      "acquisition_url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/arquivos-renavam-2025/FrotaporMunicipioetipoDEZEMBRO2025.xlsx",
+      "local_file": "data/raw/frota_municipio_dez_2025.xlsx",
+      "sha256": "bc2a01160c9f730d26a6fd37140c41d4bba399e53698d44db8a825ee12463468"
+    },
+    {
+      "name": "Estimativas da população residente em 1º de julho de 2025",
+      "institution": "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+      "official_landing_page": "https://www.ibge.gov.br/estatisticas/sociais/populacao/9103-estimativas-de-populacao.html",
+      "acquisition_url": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/POP2025_20260113.pdf",
+      "local_file": "data/raw/populacao_2025.pdf",
+      "sha256": "46dcef951229d156337626c3e4a8dbfcaa3db9648c2be33827c18cb757c7ceef"
+    }
+  ]
+}
