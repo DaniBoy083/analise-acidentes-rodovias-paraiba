@@ -9,6 +9,7 @@
     />
     <meta name="theme-color" content="#050505" />
     <title>Mapa de Risco Rodoviário da Paraíba</title>
+    <link rel="icon" type="image/png" href="/assets/favicon.png" />
     <link rel="stylesheet" href="/assets/styles.css" />
   </head>
   <body>
@@ -43,7 +44,7 @@
           <a href="#analises">Análises</a>
           <a href="#power-bi">Power BI</a>
           <a href="#metodologia">Metodologia</a>
-          <a class="nav-cta" href="#power-bi">Ver dashboard</a>
+          <a class="nav-cta" href="#power-bi">Baixar Power BI</a>
         </nav>
       </div>
     </header>
@@ -66,7 +67,7 @@
             </p>
 
             <div class="hero-actions">
-              <a class="button button-primary" href="#power-bi">Explorar no Power BI</a>
+              <a class="button button-primary" href="#power-bi">Baixar relatório Power BI</a>
               <a class="button button-secondary" href="#analises">Ver principais achados</a>
             </div>
 
@@ -165,8 +166,8 @@
               <h2>Padrões que merecem atenção</h2>
             </div>
             <p>
-              Visualizações auxiliares geradas com os dados tratados. A exploração completa será
-              publicada no relatório do Power BI.
+              Visualizações auxiliares geradas com os dados tratados. A exploração completa está
+              disponível no arquivo do Power BI para download.
             </p>
           </div>
 
@@ -234,53 +235,45 @@
         </div>
       </section>
 
-      <section id="power-bi" class="section section-red">
-        <div class="container power-bi-layout">
-          <div class="power-bi-copy reveal">
-            <span class="eyebrow"><span></span> Entrega visual final</span>
-            <h2>Dashboard desenvolvido no Power BI</h2>
-            <p>
-              O relatório final reúne cinco páginas: visão geral, análise temporal, causas e
-              gravidade, rodovias e condições da via, e indicadores municipais.
-            </p>
+      <section class="power-bi-section" id="power-bi">
+        <div class="container download-panel reveal">
+          <span class="section-eyebrow">Power BI</span>
 
-            <ul class="feature-list">
-              <li>Filtros por município, rodovia, período e causa</li>
-              <li>KPIs validados com a base tratada</li>
-              <li>Mapa geográfico e rankings proporcionais</li>
-              <li>Navegação responsiva e identidade visual paraibana</li>
-            </ul>
+          <h2>Explore o projeto completo</h2>
 
-            <a class="button button-light" data-power-bi-link href="#power-bi-frame">Abrir relatório</a>
-          </div>
+          <p>
+            Baixe o relatório interativo e abra-o no Power BI Desktop para
+            acessar as cinco páginas da análise, os filtros e o modelo de dados.
+          </p>
 
-          <div class="power-bi-shell reveal">
-            <div class="browser-bar" aria-hidden="true">
-              <span></span><span></span><span></span>
-              <div>app.powerbi.com</div>
-            </div>
+          <a
+            class="button download-button"
+            href="/downloads/mapa_risco_rodoviario_paraiba.pbix"
+            download="mapa_risco_rodoviario_paraiba.pbix"
+            aria-label="Baixar relatório do Power BI"
+          >
+            <svg
+              aria-hidden="true"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+            >
+              <path
+                d="M12 3V15M12 15L7.5 10.5M12 15L16.5 10.5M5 21H19C20.1 21 21 20.1 21 19V17M3 17V19C3 20.1 3.9 21 5 21"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
 
-            <iframe
-              id="power-bi-frame"
-              title="Dashboard do Power BI: Mapa de Risco Rodoviário da Paraíba"
-              loading="lazy"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen
-              hidden
-              data-power-bi-frame
-            ></iframe>
+            Baixar projeto Power BI
+          </a>
 
-            <div class="power-bi-placeholder" data-power-bi-placeholder>
-              <span class="power-bi-icon" aria-hidden="true">
-                <i></i><i></i><i></i><i></i>
-              </span>
-              <h3>Relatório aguardando publicação</h3>
-              <p>
-                Depois de publicar no Power BI, adicione a URL segura na variável
-                <code>VITE_POWER_BI_EMBED_URL</code> do Netlify.
-              </p>
-            </div>
-          </div>
+          <small>
+            Arquivo no formato .pbix — requer o Power BI Desktop.
+          </small>
         </div>
       </section>
 
@@ -336,7 +329,6 @@
     </footer>
 
     <div class="toast" role="status" aria-live="polite" data-toast hidden></div>
-    <script src="/config.js"></script>
     <script type="module" src="/assets/main.js"></script>
   </body>
 </html>
